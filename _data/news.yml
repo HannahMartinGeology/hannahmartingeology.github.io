@@ -2,6 +2,9 @@
 #   date: YYYY-MM-DD   (used for ordering and shown as "Mon YYYY")
 #   when: optional text shown instead of the date, e.g. "2024" if the month is unknown
 #   text: one or two sentences (Markdown links allowed)
+- date: 2026-12-07
+  when: "Dec 2026"
+  text: "Presenting my poster *The 2026-04-13 M5.7 Lake Lahontan, NV, earthquake: Coseismic Damage, Aftershocks and Afterslip* (S11G-4102) at the AGU Annual Meeting in San Francisco on Monday 7 December. [See the poster](/talks/2026-agu-lake-lahontan-earthquake)."
 - date: 2026-11-01
   text: "Awarded the University of Auckland Postgraduate Student Research Award for Earth Science, for excellent work and a first-author publication between September 2025 and August 2026."
 - date: 2026-07-15
